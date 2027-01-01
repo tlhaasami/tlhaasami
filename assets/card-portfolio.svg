@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 68" role="img" aria-label="Portfolio: tlhaasami.netlify.app">
   <g transform="translate(0 0)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
-    <rect width="241" height="68" rx="10" fill="#edf7f3"/>
-    <path d="M10 0 H58 V68 H10 A10 10 0 0 1 0 58 V10 A10 10 0 0 1 10 0 Z" fill="#ff9166"/>
-    <g transform="translate(29 34)" fill="none" stroke="#073d32" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle r="13"/><path d="M-13 0 H13 M0 -13 C8 -5 8 5 0 13 C-8 5 -8 -5 0 -13"/></g>
-    <text x="72" y="31" font-size="18" font-weight="600" fill="#073d32">Portfolio</text>
-    <text x="72" y="51" font-size="14" fill="#2f6557">tlhaasami.netlify.app</text>
+    <rect width="241" height="68" rx="10" fill="#f4f4f4"/>
+    <path d="M10 0 H58 V68 H10 A10 10 0 0 1 0 58 V10 A10 10 0 0 1 10 0 Z" fill="#c6ff3d"/>
+    <g transform="translate(29 34)" fill="none" stroke="#0a0a0a" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle r="13"/><path d="M-13 0 H13 M0 -13 C8 -5 8 5 0 13 C-8 5 -8 -5 0 -13"/></g>
+    <text x="72" y="31" font-size="18" font-weight="600" fill="#0a0a0a">Portfolio</text>
+    <text x="72" y="51" font-size="14" fill="#525252">tlhaasami.netlify.app</text>
   </g>
 </svg>
